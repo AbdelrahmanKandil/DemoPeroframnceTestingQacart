@@ -1,0 +1,8 @@
+# JMeter Logs and Results
+*.log
+*.jtl
+*.csv
+
+# OS specific
+.DS_Store
+Thumbs.db
